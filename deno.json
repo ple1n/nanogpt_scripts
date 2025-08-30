@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "@std/jsonc": "jsr:@std/jsonc@^1.0.2"
+  }
+}
